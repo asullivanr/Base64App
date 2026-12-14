@@ -46,7 +46,7 @@ copy.addEventListener('click', async () => {
 });
 function resetPage() {
   input.value = '';
-  mode.value = 'encode';
+  mode.value = 'decode';
   variant.value = 'standard';
   invalidate();
   labels();
